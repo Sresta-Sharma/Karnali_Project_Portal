@@ -1,16 +1,66 @@
-# React + Vite
+# Karnali PIMS - Project Information Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive digital portal for visualizing and managing development projects in Karnali Province of Nepal. This web application serves as a comprehensive platform to identify enabling factors of development supported by development partners in the Karnali region.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **React 19** - Modern UI library for building the user interface
+- **Vite** - Fast build tool and development server
+- **Tailwind CSS 4** - Utility-first CSS framework for styling
+- **ESLint** - Code quality and consistency
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
 
-## Expanding the ESLint configuration
+- Node.js (v18 or higher recommended)
+- npm or yarn package manager
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Installation
+
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd test2
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the development server:
+```bash
+npm run dev
+```
+
+4. Open your browser and navigate to `http://localhost:5173`
+
+## Available Scripts
+
+- `npm run dev` - Start development server with hot module replacement
+- `npm run build` - Build the project for production
+- `npm run lint` - Run ESLint to check code quality
+- `npm run preview` - Preview the production build locally
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── HeroSection.jsx      # Main header and hero content
+│   ├── AboutSection.jsx     # Project information and objectives
+│   ├── DataSourceCard.jsx   # Data source displays
+│   ├── MapSection.jsx       # Interactive map component
+│   └── Footer.jsx           # Footer section
+├── assets/
+│   └── images/              # Project images and icons
+├── App.jsx                  # Main application component
+├── main.jsx                 # Application entry point
+└── index.css               # Global styles
+
+```
+
+## Contributing
+
+This project is part of the Naxa Internship program.
